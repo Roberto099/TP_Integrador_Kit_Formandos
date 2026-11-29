@@ -1,0 +1,11 @@
+FROM jenkins/inbound-agent:jdk21
+
+USER root
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+ git python3 python3-venv python3-pip \
+ curl ca-certificates docker.io docker-cli \
+ && rm -rf /var/lib/apt/lists/*
+
+USER jenkins
