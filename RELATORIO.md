@@ -1,7 +1,7 @@
 # Relatorio de evidencias - Trabalho Pratico Integrador 01-06
 
 Nome: Roberto Pereira   Data: 29/11/2026
-URL do repositorio Git: ____________________________
+URL do repositorio Git: https://github.com/Roberto099/TP_Integrador_Kit_Formandos
 
 ## E01 - Ambiente (1 valor)
 Comandos e versoes observadas:
@@ -83,8 +83,38 @@ O contador de visitas foi preservado -> curl.exe http://127.0.0.1:18080/visits -
 ## E05 - Git (3 valores)
 Branch, hashes de commits, merge e tag v1.0.0:
 
+Branch de trabalho -> fix/health-info
+Branch principal -> main
+
+Commits->
+1. b8c4a77 – feat: ambiente integrador funcional
+2. 6eec30b – fix: acrescentar identificacao no health
+
+Alterações ->
+Adicionado o campo "team": "support" à resposta do endpoint /health no ficheiro app.py
+Atualizado o teste automático em tests/test_app.py para validar a existência do campo "team"
+
+merge foi um sucesso
+git merge fix/health-info ->
+Updating b8c4a77..6eec30b
+Fast-forward
+ app.py            | 3 ++-
+ tests/test_app.py | 1 +
+ 2 files changed, 3 insertions(+), 1 deletion(-)
+
+git tag -n -> v1.0.0          Release integrador 1.0.0
+
 ## E06 - Jenkins SUCCESS (4 valores)
 URL/numero do build, etapas e identificador da imagem construida:
+
+http://127.0.0.1:8080/job/TP_Integrador_Kit_Formandos/6
+
+Resultado -> Sucess
+
+Etapas:
+Checkout SCM -> Checkout -> Tests -> Docker Build
+Imagem -> natixis-support:ci-6
+ID de imagem -> sha256:06f98051720df385117c81903c2e4dad0c275eaec95a510bfbaa592495a6bfe6
 
 ## E07 - Jenkins FAILURE e recuperacao (2 valores)
 Build FAILURE, etapa que falhou e excerto relevante do log; build SUCCESS apos correcao:
