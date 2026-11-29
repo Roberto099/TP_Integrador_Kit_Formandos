@@ -119,6 +119,26 @@ ID de imagem -> sha256:06f98051720df385117c81903c2e4dad0c275eaec95a510bfbaa59249
 ## E07 - Jenkins FAILURE e recuperacao (2 valores)
 Build FAILURE, etapa que falhou e excerto relevante do log; build SUCCESS apos correcao:
 
+Erro na fase de testes confirmado ->
+=========================== short test summary info ============================
+FAILED tests/test_app.py::test_health - AssertionError: assert 'ok' == 'offline'
+  
+  - offline
+  + ok
+1 failed, 1 passed, 1 warning in 0.42s
+script returned exit code 1
+
+url do erro -> http://127.0.0.1:8080/job/TP_Integrador_Kit_Formandos/7
+
+Sucesso novamente ->
+
+Successfully built 06f98051720d
+Successfully tagged natixis-support:ci-8
+
+url do sucesso -> http://127.0.0.1:8080/job/TP_Integrador_Kit_Formandos/8
+
+
 ## Verificacao final
-[ ] Dockerfile [ ] compose.yaml [ ] app.py [ ] tests/ [ ] Jenkinsfile
-[ ] Historico Git [ ] Tag v1.0.0 [ ] Evidencias E01-E07
+[CONFIRMADO] Dockerfile [CONFIRMADO] compose.yaml [CONFIRMADO] app.py [CONFIRMADO] tests/ [CONFIRMADO] Jenkinsfile
+Everything up-to-date no gitHub
+[CONFIRMADO] Historico Git [CONFIRMADO] Tag v1.0.0 [CONFIRMADO] Evidencias E01-E07
